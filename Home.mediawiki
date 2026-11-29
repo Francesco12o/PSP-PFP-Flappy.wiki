@@ -1,0 +1,565 @@
+{{Short description|Homebrew arcade game for the PlayStation Portable}}
+
+{{Infobox video game
+| title       = PFP
+| full_name   = PlayStation Flap Portable
+| developer   = PFP Development Team
+| publisher   = 
+| programmer  = 
+| engine      = 
+| platform    = PlayStation Portable
+| released    = 0.1.0
+| genre       = Arcade
+| mode        = Single-player
+| language    = 
+| license     = MIT License
+}}
+
+'''PFP''', an abbreviation of '''PlayStation Flap Portable''', is a homebrew arcade video game developed for the [[PlayStation Portable]]. The game is inspired by the gameplay concept of ''[[Flappy Bird]]'', in which the player controls a flying character and attempts to navigate through a sequence of obstacles without colliding with them.
+
+The game was designed around the PlayStation Portable's physical controls and portable gaming environment. Its gameplay consists of controlling a bird-like character, navigating through pipes, managing the number of obstacles, and attempting to reach a predefined completion condition.
+
+PFP includes several interactive gameplay systems, including a pause menu, adjustable gameplay speed, pipe configuration controls, restart functionality, and separate game-over and victory states. The initial version, designated 0.1.0, represents the project's first release.
+
+== Overview ==
+
+PFP is an arcade-style game intended for the PlayStation Portable platform. Its central gameplay mechanic involves controlling the vertical movement of a character while navigating through obstacles arranged across the playing area.
+
+The game follows a relatively straightforward objective: the player must pass through successive pipe obstacles while avoiding collisions. The design is based on short gameplay sessions, repeated attempts, and progressively navigating the obstacle course.
+
+Unlike a conventional adaptation that reproduces every aspect of an existing game, PFP implements its own control configuration and additional gameplay options intended for the PlayStation Portable.
+
+The game uses the handheld console's physical buttons for its primary interactions. The Cross button is used to control the character's movement, while other buttons provide access to pausing, restarting, and modifying the obstacle configuration.
+
+== Name and terminology ==
+
+=== Name ===
+
+The name ''PFP'' is an abbreviation of ''PlayStation Flap Portable''.
+
+The three letters represent the project's intended platform and its central gameplay mechanic:
+
+* '''P''' — PlayStation.
+* '''F''' — Flap.
+* '''P''' — Portable.
+
+The complete name is written as ''PlayStation Flap Portable''. The abbreviated form, ''PFP'', is used as the primary project name in source files, documentation, release materials, and references to the game.
+
+=== Spelling ===
+
+The official spelling of the project name is '''PFP'''.
+
+The full name uses three separate words, with the first letters capitalised:
+
+<pre>
+PlayStation Flap Portable
+</pre>
+
+The following forms refer to the same project:
+
+* PFP
+* PlayStation Flap Portable
+
+The abbreviation should not be confused with unrelated uses of the same three-letter combination.
+
+== Development ==
+
+=== Project background ===
+
+PFP was developed as a homebrew game for the PlayStation Portable.
+
+The project explores the implementation of an arcade-style game on a handheld console using its native button configuration and software environment.
+
+Its design focuses on a simple primary gameplay mechanic supplemented by additional interactive systems. These systems allow the player to modify certain gameplay parameters without requiring external configuration.
+
+The project also includes a set of prebuilt game assets and documentation intended to support distribution and development.
+
+=== Development objectives ===
+
+The main objectives of the project include:
+
+* Developing an arcade game for the PlayStation Portable.
+* Implementing a responsive character-control system.
+* Creating an obstacle-navigation gameplay mechanic.
+* Supporting the physical buttons of the console.
+* Providing an interactive pause system.
+* Allowing certain gameplay parameters to be adjusted during a session.
+* Implementing restart and reset functionality.
+* Providing a defined completion condition.
+* Producing a package suitable for compatible PSP homebrew environments.
+
+=== Development environment ===
+
+The project uses a PlayStation Portable development environment.
+
+The development process involves compiling the game's source code into an executable format compatible with the target platform.
+
+The resulting application is distributed in the form of a PSP game package, which can be installed in the appropriate directory on a compatible Memory Stick.
+
+The primary executable is distributed using the filename:
+
+<pre>
+EBOOT.PBP
+</pre>
+
+This filename is conventionally used by PlayStation Portable homebrew applications.
+
+=== Version 0.1.0 ===
+
+Version 0.1.0 is the initial release of PFP.
+
+This version introduces the principal gameplay system and its associated controls. It includes the ability to control the player character, navigate through pipes, pause and resume gameplay, modify pipe-related parameters, and restart a session.
+
+The initial release also contains a completion condition based on passing a specified number of pipes.
+
+The version identifier follows a three-component numerical format consisting of a major, minor, and patch component.
+
+In the identifier 0.1.0:
+
+* The first component identifies the major version.
+* The second component identifies the minor version.
+* The third component identifies the patch version.
+
+The release is designated 0.1.0 because it represents the project's initial published version.
+
+== Gameplay ==
+
+=== General mechanics ===
+
+The gameplay of PFP is based on controlling a flying character through an obstacle course.
+
+The player must repeatedly activate the movement control to maintain the character's position and navigate between pipes.
+
+The central challenge is avoiding collisions while progressing through the course.
+
+The game is designed around a repeated gameplay cycle:
+
+# The player starts a game session.
+# The character enters the playable area.
+# The player uses the Cross button to control the character's movement.
+# The character navigates through the pipe obstacles.
+# The player attempts to avoid collisions.
+# The session continues until a game-ending condition is reached.
+
+The game provides a game-over state when the player fails to complete the current attempt.
+
+=== Character control ===
+
+The player controls a yellow circular character.
+
+The primary movement interaction is assigned to the Cross button.
+
+Activating this button causes the character to perform its flap action. The player must use this action to control the character's vertical position while navigating through the obstacles.
+
+The movement mechanic is designed to be operated using the PlayStation Portable's physical buttons.
+
+=== Obstacles ===
+
+The principal obstacles in PFP are pipes.
+
+The player must navigate through the available openings without colliding with the obstacles.
+
+The number of pipes is associated with the game's progression and completion condition.
+
+The game also provides functionality for modifying the pipe configuration through its interactive controls.
+
+=== Pipe progression ===
+
+Pipes form the primary progression mechanism of the game.
+
+As the player successfully navigates through obstacles, the game advances toward its completion condition.
+
+The initial release uses a target of 20 pipes for the victory condition.
+
+Once the required number of pipes has been passed, the game reaches its victory state.
+
+=== Game over ===
+
+A game-over state occurs when the player fails to continue the obstacle-navigation sequence.
+
+The game displays a game-over dialogue to indicate that the current attempt has ended.
+
+The game-over system distinguishes an unsuccessful attempt from the successful completion state.
+
+=== Victory condition ===
+
+The initial version of PFP includes a victory condition based on passing 20 pipes.
+
+When the player reaches the required number, the game transitions to its completion state.
+
+This provides a defined objective for each gameplay session.
+
+== Controls ==
+
+PFP uses the PlayStation Portable's physical button layout.
+
+The controls are divided between primary gameplay actions and menu-related interactions.
+
+=== Gameplay controls ===
+
+{| class="wikitable"
+! Button
+! Function
+|-
+| Cross (X)
+| Performs the flap action.
+|-
+| Start
+| Pauses or resumes gameplay.
+|}
+
+=== Menu controls ===
+
+{| class="wikitable"
+! Button
+! Function
+|-
+| Select
+| Opens a confirmation dialogue for randomizing the pipes and restarting the game.
+|-
+| Square
+| Opens a confirmation dialogue for clearing the pipes and restarting the game.
+|}
+
+=== Pause controls ===
+
+The pause system provides access to additional gameplay configuration options.
+
+While the game is paused, the directional controls can be used to modify selected parameters.
+
+{| class="wikitable"
+! Button
+! Function
+|-
+| D-pad Up
+| Increases the pipe target.
+|-
+| D-pad Down
+| Decreases the pipe target.
+|}
+
+The pause menu also provides functionality for adjusting the game speed.
+
+An additional option allows the player to move directly toward the game's completion state.
+
+These options are intended to provide additional control over a gameplay session without requiring the player to restart the application.
+
+== Pause system ==
+
+The pause system is activated using the Start button.
+
+When activated, gameplay is suspended and the player can access the available pause-related options.
+
+The system provides more than a simple pause-and-resume function. It also acts as an interface for adjusting selected gameplay parameters.
+
+=== Adjusting the pipe target ===
+
+The player can modify the pipe target while the game is paused.
+
+The Up direction increases the target, while the Down direction decreases it.
+
+This option changes the target used by the gameplay system.
+
+=== Adjusting game speed ===
+
+PFP includes an option for changing the speed of gameplay.
+
+The option is accessible through the pause interface.
+
+Adjusting the game speed allows the player to modify the pace of the session.
+
+=== Completion shortcut ===
+
+The pause interface includes an option that allows the player to move directly toward the game's completion state.
+
+This provides an alternative way of reaching the end of a session without manually navigating through every obstacle.
+
+== Pipe configuration ==
+
+PFP includes interactive controls for modifying the pipe arrangement.
+
+Two dedicated buttons provide different pipe-related operations.
+
+=== Randomization ===
+
+The Select button opens a confirmation dialogue for randomizing the pipes.
+
+After the operation is confirmed, the pipe configuration is randomized and the game restarts.
+
+The confirmation system is intended to prevent accidental activation of the operation.
+
+=== Clearing pipes ===
+
+The Square button opens a confirmation dialogue for clearing the pipes.
+
+Once confirmed, the current pipes are cleared and the game restarts.
+
+This operation is distinct from pipe randomization because its purpose is to remove the existing pipe configuration rather than generate a randomized one.
+
+=== Confirmation dialogues ===
+
+Both operations use a Yes and No confirmation interface.
+
+The dialogue allows the player to confirm or cancel the requested operation.
+
+This provides an additional interaction layer for actions that modify the current gameplay session.
+
+== User interface ==
+
+The user interface provides the visual and interactive elements required to operate the game.
+
+Its principal components include:
+
+* The gameplay area.
+* The player character.
+* The pipe obstacles.
+* The pause interface.
+* Confirmation dialogues.
+* The game-over dialogue.
+* The victory state.
+
+The interface is designed for operation through the console's physical controls.
+
+=== Gameplay interface ===
+
+During normal gameplay, the player interacts with the character and the pipe obstacles.
+
+The primary objective remains navigating through the obstacles without collision.
+
+=== Confirmation interface ===
+
+Confirmation dialogues are used for pipe-related operations.
+
+The player can select between Yes and No to determine whether the requested operation should proceed.
+
+=== End-of-game interface ===
+
+The game provides separate states for unsuccessful and successful gameplay sessions.
+
+The game-over dialogue indicates an unsuccessful attempt.
+
+The victory state indicates that the player has reached the completion condition.
+
+== Platform ==
+
+=== PlayStation Portable ===
+
+PFP is designed for the [[PlayStation Portable]], a handheld video game console developed by [[Sony Interactive Entertainment|Sony Computer Entertainment]].
+
+The PlayStation Portable uses a dedicated hardware platform and supports games distributed through its proprietary executable packaging format.
+
+PFP is distributed as a homebrew application rather than a conventional commercial UMD release.
+
+=== Homebrew software ===
+
+Homebrew software refers to applications and games developed for a platform outside its conventional official software distribution process.
+
+PFP belongs to this category because it is developed for execution in compatible PSP homebrew environments.
+
+Homebrew applications commonly use the PSP's game directory structure and the EBOOT.PBP executable package format.
+
+=== PPSSPP ===
+
+PFP is also intended to be compatible with PPSSPP, a software emulator designed to reproduce the functionality of the PlayStation Portable.
+
+PPSSPP allows compatible PSP software to be executed on supported desktop and mobile operating systems.
+
+Compatibility can depend on the emulator version, configuration, and the particular software implementation.
+
+== Installation ==
+
+=== Requirements ===
+
+To install PFP on a PlayStation Portable, the user requires:
+
+* A compatible PlayStation Portable system.
+* A Memory Stick or compatible storage solution.
+* A copy of the PFP release package.
+* A compatible homebrew execution environment.
+
+=== Installation procedure ===
+
+The conventional PSP game directory is:
+
+<pre>
+PSP/GAME/
+</pre>
+
+The PFP game folder should be placed inside this directory.
+
+The expected directory structure is:
+
+<pre>
+PSP/
+└── GAME/
+    └── PFP/
+        ├── EBOOT.PBP
+        ├── PARAM.SFO
+        ├── ICON0.PNG
+        └── DATA/
+            └── GAME/
+</pre>
+
+After the files have been copied, the user can navigate to the Game section of the PlayStation Portable interface and launch the application if the system supports its execution.
+
+=== Installation on PPSSPP ===
+
+PPSSPP provides a virtual environment for executing compatible PSP software.
+
+The PFP package can be placed in a directory accessible to the emulator.
+
+The user can then navigate to the directory through the emulator's game browser.
+
+The exact installation procedure depends on the operating system and storage configuration.
+
+== Distribution ==
+
+PFP is distributed as a PlayStation Portable homebrew application.
+
+The principal executable is packaged in EBOOT.PBP format.
+
+The release package contains the files required by the game and its associated metadata and visual resources.
+
+The initial version is identified as 0.1.0.
+
+The project also maintains documentation and supporting development files.
+
+== Technical information ==
+
+=== Executable format ===
+
+The principal PSP executable is EBOOT.PBP.
+
+PBP is a package format used by the PlayStation Portable to organize executable content and associated resources.
+
+A PBP package can contain several sections, including:
+
+* Parameter information.
+* Application icons.
+* Background graphics.
+* Preview resources.
+* Executable content.
+
+PFP uses this packaging system for its PSP distribution.
+
+=== Parameter information ===
+
+The PARAM.SFO file contains application metadata used by the PlayStation Portable interface.
+
+It is included in the game's directory alongside the executable.
+
+=== Application icon ===
+
+The ICON0.PNG file provides an icon resource for the game.
+
+The icon is used by the PSP interface when displaying the application.
+
+=== Data directory ===
+
+The game package includes a DATA directory for additional game-related resources.
+
+Its contents depend on the particular release and build configuration.
+
+== Project structure ==
+
+The project repository contains source code, documentation, and prebuilt resources.
+
+The repository is used to maintain the files associated with development and distribution.
+
+The project structure may include:
+
+<pre>
+PFP/
+├── EBOOT.PBP
+├── PARAM.SFO
+├── ICON0.PNG
+└── DATA/
+    └── GAME/
+</pre>
+
+The installed game structure is distinct from the source repository structure.
+
+The repository can contain additional files required for building, documenting, or maintaining the project.
+
+== Release history ==
+
+=== Version 0.1.0 ===
+
+'''0.1.0''' is the first release of PFP.
+
+The initial release introduces the core arcade gameplay system.
+
+The version includes:
+
+* Player character movement.
+* Pipe-based obstacle navigation.
+* Cross button flap control.
+* Start button pause functionality.
+* Select button pipe randomization.
+* Square button pipe clearing.
+* Confirmation dialogues.
+* Adjustable pipe target.
+* Adjustable game speed.
+* Game-over state.
+* Victory condition based on passing 20 pipes.
+
+The release establishes the initial gameplay and control structure of the project.
+
+== Development and maintenance ==
+
+The PFP project is maintained through its source repository.
+
+The repository provides a location for storing the project's source files, release documentation, and supporting assets.
+
+Development work may involve:
+
+* Correcting gameplay defects.
+* Improving control responsiveness.
+* Refining the user interface.
+* Improving compatibility.
+* Optimizing executable size.
+* Updating documentation.
+* Adding new gameplay functionality.
+
+Changes to the project can be distributed through subsequent releases.
+
+== Reception and availability ==
+
+PFP is a homebrew project intended for users interested in arcade games and PlayStation Portable software.
+
+Its availability is associated with the project's distribution channels.
+
+No independently verified sales figures, player statistics, review scores, or commercial performance measurements are provided in this article.
+
+== Legal status ==
+
+PFP is a third-party homebrew project developed for the PlayStation Portable.
+
+The project is not identified as an official Sony-developed game.
+
+References to the PlayStation Portable and its associated software formats describe the target platform and technical environment.
+
+The project uses the MIT License, according to its repository license information.
+
+The MIT License permits specified forms of use, modification, distribution, and sublicensing subject to its conditions.
+
+== See also ==
+
+* [[PlayStation Portable]]
+* [[Homebrew (video games)]]
+* [[Flappy Bird]]
+* [[PPSSPP]]
+* [[EBOOT.PBP]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://github.com/Francesco12o/PSP-PFP-Flappy PFP source repository]
+
+[[Category:2026 video games]]
+[[Category:PlayStation Portable games]]
+[[Category:Homebrew video games]]
+[[Category:Arcade video games]]
