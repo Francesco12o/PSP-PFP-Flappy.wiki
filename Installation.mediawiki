@@ -1,0 +1,391 @@
+{{Short description|Installation instructions for PlayStation Flap Portable}}
+
+'''Installation of PFP''' refers to the process of deploying and running PlayStation Flap Portable on a compatible PlayStation Portable system or emulator.
+
+PFP is distributed as a homebrew application using the PlayStation Portable's PBP packaging format. The main executable is named <code>EBOOT.PBP</code> and is placed inside the game's directory.
+
+The conventional installation location on a PSP Memory Stick is <code>PSP/GAME/PFP/</code>. After the application has been copied to the appropriate location, it can be accessed through the console's Game menu, provided that the system supports the execution of the application.
+
+This article describes the installation procedure, directory structure, storage requirements, emulator deployment, and common installation problems.
+
+== System requirements ==
+
+=== PlayStation Portable hardware ===
+
+Installation on an original PlayStation Portable requires a compatible console and storage device.
+
+The following components are generally required:
+
+* A PlayStation Portable system.
+* A compatible Memory Stick or storage solution.
+* A copy of the PFP distribution package.
+* A computer or another device capable of transferring files to the storage medium.
+* A compatible homebrew execution environment.
+
+The precise requirements may depend on the console's firmware configuration and the distribution package.
+
+=== Homebrew environment ===
+
+PFP is distributed as homebrew software.
+
+The ability to execute homebrew applications depends on the system configuration. A compatible homebrew environment may be required.
+
+The installation of PFP does not itself install or modify the console's firmware.
+
+Users should ensure that their system is configured to execute compatible homebrew applications before attempting to launch the game.
+
+=== Emulator requirements ===
+
+PFP is also intended for use with PPSSPP, an emulator designed to run PlayStation Portable software.
+
+A compatible version of PPSSPP and access to the PFP application files are required.
+
+The exact procedure depends on the operating system and emulator configuration.
+
+== Obtaining the application ==
+
+PFP is distributed through its project repository and release packages.
+
+The recommended source for obtaining the application is the project's official distribution location.
+
+The release package should contain the executable and the resources required by the application.
+
+The initial release is identified as version 0.1.0.
+
+Users should obtain the complete package rather than downloading individual files from an incomplete directory structure.
+
+== Installation on PlayStation Portable ==
+
+=== Preparing the Memory Stick ===
+
+The first step is to connect the PSP storage medium to a computer.
+
+The Memory Stick can be accessed through a compatible USB connection or an appropriate card reader.
+
+After the storage medium has been mounted, locate the directory named:
+
+<pre>
+PSP
+</pre>
+
+Inside this directory, locate or create the directory:
+
+<pre>
+GAME
+</pre>
+
+The <code>GAME</code> directory is the conventional location for PSP applications and homebrew games.
+
+=== Creating the PFP directory ===
+
+Inside <code>PSP/GAME/</code>, create a directory named:
+
+<pre>
+PFP
+</pre>
+
+The resulting path is:
+
+<pre>
+PSP/GAME/PFP/
+</pre>
+
+The directory name is used to organize the application files.
+
+=== Copying the application files ===
+
+Extract the contents of the PFP distribution package.
+
+Copy the application's files into the newly created <code>PFP</code> directory.
+
+The main executable must be located at:
+
+<pre>
+PSP/GAME/PFP/EBOOT.PBP
+</pre>
+
+The expected installation structure is:
+
+<pre>
+PSP/
+└── GAME/
+    └── PFP/
+        ├── EBOOT.PBP
+        ├── PARAM.SFO
+        ├── ICON0.PNG
+        └── DATA/
+            └── GAME/
+</pre>
+
+The structure above represents the expected packaged layout. Additional resources may be present depending on the release.
+
+It is important that <code>EBOOT.PBP</code> is located directly inside the PFP directory rather than inside an additional nested directory.
+
+An incorrect structure may prevent the application from appearing in the console's game browser.
+
+=== Safely disconnecting the storage device ===
+
+After copying the files, safely disconnect the storage device from the computer.
+
+If the PSP is connected through USB mode, exit USB mode before navigating through the console interface.
+
+This allows the system to access the updated directory structure.
+
+=== Launching PFP ===
+
+After the files have been transferred:
+
+# Turn on the PlayStation Portable.
+# Navigate to the Game section of the XMB interface.
+# Open the Memory Stick entry.
+# Locate PFP in the available applications.
+# Select the application to launch it.
+
+If the application is installed correctly and the system supports its execution, PFP should start.
+
+== Installation using PPSSPP ==
+
+PPSSPP provides an alternative method of executing PFP without requiring an original PlayStation Portable console.
+
+The emulator reproduces the software environment of the PSP on supported platforms.
+
+=== Preparing the application directory ===
+
+Extract the PFP distribution package into a directory accessible to PPSSPP.
+
+The application should retain its expected internal structure.
+
+For example:
+
+<pre>
+Games/
+└── PFP/
+    ├── EBOOT.PBP
+    ├── PARAM.SFO
+    ├── ICON0.PNG
+    └── DATA/
+</pre>
+
+The directory can be stored in a location accessible to the emulator.
+
+=== Launching through the emulator ===
+
+After extracting the package:
+
+# Open PPSSPP.
+# Navigate to the directory containing the PFP application.
+# Locate the PFP game entry.
+# Select the application.
+# Allow the emulator to load the executable.
+
+The application should start if the package is valid and compatible with the emulator.
+
+=== Emulator compatibility ===
+
+Compatibility can depend on the PPSSPP version, operating system, graphics configuration, and the particular implementation of the game.
+
+If the application does not start, users should verify the integrity of the package and consult the emulator's logs where available.
+
+== Application directory structure ==
+
+The installed application uses a directory containing its executable, metadata, icon, and additional resources.
+
+=== EBOOT.PBP ===
+
+<code>EBOOT.PBP</code> is the primary application package.
+
+It contains the executable and associated resources required by the PlayStation Portable software environment.
+
+It must be placed directly inside the PFP installation directory.
+
+=== PARAM.SFO ===
+
+<code>PARAM.SFO</code> contains application metadata.
+
+The PlayStation Portable uses this information when identifying and displaying software through its interface.
+
+=== ICON0.PNG ===
+
+<code>ICON0.PNG</code> is the application icon resource.
+
+It is used by the PSP interface when displaying the game in the Game menu.
+
+=== DATA directory ===
+
+The <code>DATA</code> directory contains additional application resources.
+
+The exact contents depend on the particular release and build.
+
+The directory should be preserved when copying the complete distribution package.
+
+== Verifying the installation ==
+
+After installation, users can verify that the application has been copied correctly.
+
+The following checks are recommended:
+
+* Confirm that the PFP directory exists.
+* Confirm that <code>EBOOT.PBP</code> is present.
+* Confirm that the executable is not zero bytes in size.
+* Confirm that the additional distribution files have been extracted.
+* Confirm that the directory is located under <code>PSP/GAME/</code> on original hardware.
+* Confirm that the console or emulator can access the storage location.
+
+A correctly structured installation should resemble the directory layout described above.
+
+== Updating PFP ==
+
+When a newer version becomes available, users may replace the existing installation with the updated distribution.
+
+A general update procedure is:
+
+# Obtain the newer PFP release.
+# Preserve any files that need to be retained.
+# Close the currently running application.
+# Replace the previous application files with the new release files.
+# Verify the resulting directory structure.
+# Launch the updated application.
+
+The update procedure may differ if a future version introduces additional files or changes its internal directory structure.
+
+Users should consult the documentation accompanying each release.
+
+== Removing PFP ==
+
+PFP can be removed by deleting its application directory from the storage device.
+
+On original PSP hardware, the conventional location is:
+
+<pre>
+PSP/GAME/PFP/
+</pre>
+
+Deleting this directory removes the installed application files.
+
+Users should verify that they are deleting the correct directory before proceeding.
+
+Removing the game does not require deleting the entire <code>PSP/GAME/</code> directory.
+
+== Troubleshooting ==
+
+=== PFP does not appear in the Game menu ===
+
+Possible causes include:
+
+* The application is located outside the conventional game directory.
+* The directory structure contains an additional nested folder.
+* <code>EBOOT.PBP</code> is missing.
+* The executable was not extracted correctly.
+* The system does not support the application's execution environment.
+
+Verify that the executable is located at:
+
+<pre>
+PSP/GAME/PFP/EBOOT.PBP
+</pre>
+
+=== The application fails to start ===
+
+Possible causes include:
+
+* An incomplete or corrupted distribution package.
+* An incompatible system configuration.
+* An invalid executable.
+* Missing application resources.
+* Emulator compatibility issues.
+
+Verify the integrity of the release package and confirm that all required files are present.
+
+=== The application displays an error ===
+
+If an error appears during startup, record the displayed message and the environment in which it occurred.
+
+Useful diagnostic information includes:
+
+* Console model.
+* Firmware configuration.
+* Homebrew environment.
+* Application version.
+* Whether the issue occurs on original hardware or PPSSPP.
+
+This information can help identify whether the problem originates from the installation, executable, or runtime environment.
+
+=== The game directory is nested incorrectly ===
+
+An incorrect directory structure can prevent the PSP from identifying the application.
+
+For example, the following structure is generally incorrect:
+
+<pre>
+PSP/
+└── GAME/
+    └── PFP/
+        └── PFP/
+            └── EBOOT.PBP
+</pre>
+
+The executable should instead be located directly inside the first PFP directory:
+
+<pre>
+PSP/
+└── GAME/
+    └── PFP/
+        └── EBOOT.PBP
+</pre>
+
+=== Missing resources ===
+
+If the application starts but some resources are unavailable, verify that the complete release package was extracted.
+
+Do not copy only the executable when the release includes additional required files.
+
+== Frequently asked questions ==
+
+=== Is PFP compatible with the original PlayStation Portable? ===
+
+PFP is designed for the PlayStation Portable. Execution depends on the console's compatibility with the application's homebrew environment.
+
+=== Can PFP run on PPSSPP? ===
+
+PFP is intended to support PPSSPP. Actual compatibility may depend on the emulator version and configuration.
+
+=== Does PFP require installation to the internal system storage? ===
+
+The conventional PSP installation method uses the Memory Stick directory structure. The game is not installed through the console's firmware installer.
+
+=== Where should EBOOT.PBP be located? ===
+
+The expected location is:
+
+<pre>
+PSP/GAME/PFP/EBOOT.PBP
+</pre>
+
+=== Can the game be removed? ===
+
+Yes. The application can be removed by deleting its PFP directory from the storage device.
+
+=== Which version is covered by this article? ===
+
+This article describes the installation procedure for PFP 0.1.0. Future releases may introduce changes to the package structure or installation requirements.
+
+== See also ==
+
+* [[PFP (video game)]]
+* [[PlayStation Portable]]
+* [[Homebrew (video games)]]
+* [[PPSSPP]]
+* [[EBOOT.PBP]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://github.com/Francesco12o/PSP-PFP-Flappy PFP project repository]
+
+[[Category:PFP]]
+[[Category:PlayStation Portable]]
+[[Category:Video game installation]]
+[[Category:Homebrew software]]
